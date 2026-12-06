@@ -23,6 +23,7 @@ tempCodeRunnerFile.*
 *.swp
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # 本工具的工作目录
 .workbuddy/
